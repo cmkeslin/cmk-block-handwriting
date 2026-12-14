@@ -1,0 +1,16 @@
+/* CMK Block Handwriting — web font. Place the .woff2/.woff files next to this CSS. */
+@font-face {
+  font-family: "CMK Block Handwriting";
+  src: url("CMKBlockHandwriting.woff2") format("woff2"),
+       url("CMKBlockHandwriting.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.cmk-hand {
+  font-family: "CMK Block Handwriting", "Segoe Print", "Bradley Hand", cursive;
+  font-feature-settings: "calt" 1;   /* cycles letter variants so repeats don't match */
+  font-variant-ligatures: contextual;
+  letter-spacing: 0.01em;
+  line-height: 1.5;
+}

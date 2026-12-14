@@ -1,0 +1,16 @@
+/* CMK Block Handwriting v4.3, public domain (CC0 1.0). Served from jsDelivr; pinned to v4.3. */
+@font-face {
+  font-family: "CMK Block Handwriting";
+  src: url("https://cdn.jsdelivr.net/gh/cmkeslin/cmk-block-handwriting@v4.3/fonts/web/CMKBlockHandwriting.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/cmkeslin/cmk-block-handwriting@v4.3/fonts/web/CMKBlockHandwriting.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.cmk-hand {
+  font-family: "CMK Block Handwriting", "Segoe Print", "Bradley Hand", cursive;
+  font-feature-settings: "calt" 1;
+  font-variant-ligatures: contextual;
+  letter-spacing: 0.01em;
+  line-height: 1.5;
+}
